@@ -1,0 +1,7 @@
+{
+  "accounts": [
+    { "email": "you@gmail.com", "label": "Personal" },
+    { "email": "you@company.com", "label": "Work" }
+  ],
+  "pollIntervalMinutes": 10
+}
